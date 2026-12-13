@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@600;700;800&family=Funnel+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f7f7f4,#141413);--ink:light-dark(#16161a,#f2f1ec);--soft:light-dark(#66666e,#a3a39c);--rule:light-dark(#e4e4df,#2c2c29);--card:light-dark(#fff,#1e1e1c);--acc:#d63a12;--accTx:light-dark(#c2340f,#f26a44);--hl:#ffd60a;--hlInk:#16161a;--disp:"Funnel Display","Funnel Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+:root{color-scheme:light;--bg:light-dark(#f7f7f4,#141413);--ink:light-dark(#16161a,#f2f1ec);--soft:light-dark(#66666e,#a3a39c);--rule:light-dark(#e4e4df,#2c2c29);--card:light-dark(#fff,#1e1e1c);--acc:#d63a12;--accTx:light-dark(#c2340f,#f26a44);--hl:#ffd60a;--hlInk:#16161a;--disp:"Funnel Display","Funnel Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
